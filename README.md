@@ -7,6 +7,12 @@ The Library Tech Help AI Assistant is designed to provide users with instant sup
 - **24/7 Availability**: Your go-to source for library technology information, available around the clock.
 - **Interactive Chat Interface**: Engage with users through a conversational interface.
 - **Comprehensive Resource Database**: Access to various documents, links, and FAQs relevant to library technologies.
+- **Visual Troubleshooting Guides**: Quick, step-by-step help for connecting to Wi-Fi and printing.
+
+## Visual troubleshooting guides
+
+- [Connect to library Wi-Fi](images/wifi-connection.svg)
+- [Printer quick checklist](images/printer-checklist.svg)
 
 ## Getting Started
 1. **Installation**: To set up the assistant locally, clone the repository using:

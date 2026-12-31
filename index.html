@@ -322,6 +322,26 @@
     align-items: flex-start;
   }
 
+  .visual-guides {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .visual-guide {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+  }
+
+  @media (max-width: 560px) {
+    .visual-guides { grid-template-columns: 1fr; }
+    header { padding: 0 1rem; }
+  }
+
   @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
   @keyframes slideUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes bounce { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-6px); } }
@@ -345,6 +365,11 @@
   <div class="api-notice">
     ⚠️ <span>To run this app, open the HTML file and add your Anthropic API key where indicated in the JavaScript. Then host on GitHub Pages for a live URL.</span>
   </div>
+
+  <section class="visual-guides" aria-label="Visual troubleshooting guides">
+    <img class="visual-guide" src="images/wifi-connection.svg" alt="Wi-Fi guide: open Wi-Fi settings, select the library's official network, then complete any sign-in page."/>
+    <img class="visual-guide" src="images/printer-checklist.svg" alt="Printer guide: select the correct printer, check paper and messages, then retry one page."/>
+  </section>
 
   <div>
     <div class="quick-label">Common issues — tap to ask</div>

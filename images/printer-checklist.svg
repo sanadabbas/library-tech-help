@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" role="img" aria-labelledby="title description">
+  <title id="title">Printer quick checklist</title>
+  <desc id="description">Three steps: select the correct printer, check paper and displayed messages, and retry one page.</desc>
+  <rect width="760" height="280" rx="20" fill="#f4f1eb"/>
+  <text x="32" y="46" fill="#1a2e4a" font-family="Arial, sans-serif" font-size="24" font-weight="700">Printer quick checklist</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(24 68)">
+      <rect width="224" height="184" rx="14" fill="#fffef9" stroke="#ddd8ce" stroke-width="2"/>
+      <circle cx="32" cy="32" r="18" fill="#c9a84c"/>
+      <text x="32" y="39" text-anchor="middle" fill="#1a2e4a" font-size="20" font-weight="700">1</text>
+      <rect x="80" y="25" width="58" height="45" rx="6" fill="none" stroke="#1a2e4a" stroke-width="4"/>
+      <path d="M70 42h78v31H70zM87 61h44v26H87z" fill="#fffef9" stroke="#1a2e4a" stroke-width="4"/>
+      <text x="18" y="111" fill="#1a2e4a" font-size="17" font-weight="700">Select the right printer</text>
+      <text x="18" y="138" fill="#6b6560" font-size="14">Check the printer name</text>
+      <text x="18" y="158" fill="#6b6560" font-size="14">before you press Print.</text>
+    </g>
+    <g transform="translate(268 68)">
+      <rect width="224" height="184" rx="14" fill="#fffef9" stroke="#ddd8ce" stroke-width="2"/>
+      <circle cx="32" cy="32" r="18" fill="#c9a84c"/>
+      <text x="32" y="39" text-anchor="middle" fill="#1a2e4a" font-size="20" font-weight="700">2</text>
+      <path d="M82 24h48l13 13v39H82z" fill="none" stroke="#1a2e4a" stroke-linejoin="round" stroke-width="4"/>
+      <path d="M130 25v14h13M94 52h36M94 63h29" stroke="#c9a84c" stroke-linecap="round" stroke-width="4"/>
+      <text x="18" y="111" fill="#1a2e4a" font-size="17" font-weight="700">Check paper and messages</text>
+      <text x="18" y="138" fill="#6b6560" font-size="14">Look for paper or error</text>
+      <text x="18" y="158" fill="#6b6560" font-size="14">messages on the printer.</text>
+    </g>
+    <g transform="translate(512 68)">
+      <rect width="224" height="184" rx="14" fill="#fffef9" stroke="#ddd8ce" stroke-width="2"/>
+      <circle cx="32" cy="32" r="18" fill="#c9a84c"/>
+      <text x="32" y="39" text-anchor="middle" fill="#1a2e4a" font-size="20" font-weight="700">3</text>
+      <rect x="79" y="24" width="64" height="48" rx="6" fill="none" stroke="#1a2e4a" stroke-width="4"/>
+      <path d="M92 48h38M92 59h28M94 82l10 10 24-25" fill="none" stroke="#c9a84c" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+      <text x="18" y="111" fill="#1a2e4a" font-size="17" font-weight="700">Retry one page</text>
+      <text x="18" y="138" fill="#6b6560" font-size="14">Try a single page first.</text>
+      <text x="18" y="158" fill="#6b6560" font-size="14">Ask staff if it still won't print.</text>
+    </g>
+  </g>
+</svg>

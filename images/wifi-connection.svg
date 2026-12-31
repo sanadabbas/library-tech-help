@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" role="img" aria-labelledby="title description">
+  <title id="title">Connect to library Wi-Fi</title>
+  <desc id="description">Three steps: open Wi-Fi settings, choose the library's official network, and finish any sign-in page.</desc>
+  <rect width="760" height="280" rx="20" fill="#f4f1eb"/>
+  <text x="32" y="46" fill="#1a2e4a" font-family="Arial, sans-serif" font-size="24" font-weight="700">Connect to library Wi-Fi</text>
+  <g font-family="Arial, sans-serif">
+    <g transform="translate(24 68)">
+      <rect width="224" height="184" rx="14" fill="#fffef9" stroke="#ddd8ce" stroke-width="2"/>
+      <circle cx="32" cy="32" r="18" fill="#c9a84c"/>
+      <text x="32" y="39" text-anchor="middle" fill="#1a2e4a" font-size="20" font-weight="700">1</text>
+      <path d="M75 41c16-15 40-15 56 0M83 50c11-10 29-10 40 0M94 60c5-5 13-5 18 0" fill="none" stroke="#1a2e4a" stroke-linecap="round" stroke-width="4"/>
+      <circle cx="103" cy="70" r="3" fill="#1a2e4a"/>
+      <text x="18" y="105" fill="#1a2e4a" font-size="17" font-weight="700">Open Wi-Fi settings</text>
+      <text x="18" y="132" fill="#6b6560" font-size="14">Find the Wi-Fi symbol</text>
+      <text x="18" y="152" fill="#6b6560" font-size="14">on your device.</text>
+    </g>
+    <g transform="translate(268 68)">
+      <rect width="224" height="184" rx="14" fill="#fffef9" stroke="#ddd8ce" stroke-width="2"/>
+      <circle cx="32" cy="32" r="18" fill="#c9a84c"/>
+      <text x="32" y="39" text-anchor="middle" fill="#1a2e4a" font-size="20" font-weight="700">2</text>
+      <rect x="76" y="23" width="72" height="52" rx="6" fill="none" stroke="#1a2e4a" stroke-width="4"/>
+      <path d="M88 39h48M88 51h36M88 63h42" stroke="#c9a84c" stroke-linecap="round" stroke-width="4"/>
+      <text x="18" y="105" fill="#1a2e4a" font-size="17" font-weight="700">Choose the right network</text>
+      <text x="18" y="132" fill="#6b6560" font-size="14">Select the library's official</text>
+      <text x="18" y="152" fill="#6b6560" font-size="14">network. Ask staff if unsure.</text>
+    </g>
+    <g transform="translate(512 68)">
+      <rect width="224" height="184" rx="14" fill="#fffef9" stroke="#ddd8ce" stroke-width="2"/>
+      <circle cx="32" cy="32" r="18" fill="#c9a84c"/>
+      <text x="32" y="39" text-anchor="middle" fill="#1a2e4a" font-size="20" font-weight="700">3</text>
+      <rect x="82" y="22" width="60" height="54" rx="7" fill="none" stroke="#1a2e4a" stroke-width="4"/>
+      <path d="m93 49 10 10 24-25" fill="none" stroke="#c9a84c" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+      <text x="18" y="105" fill="#1a2e4a" font-size="17" font-weight="700">Finish sign-in</text>
+      <text x="18" y="132" fill="#6b6560" font-size="14">Complete the sign-in page</text>
+      <text x="18" y="152" fill="#6b6560" font-size="14">if one appears, then test.</text>
+    </g>
+  </g>
+</svg>
